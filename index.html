@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Albi Defense - Tower Defense Game</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="ui-top">
+            <div class="game-info">
+                <div class="stat">
+                    <span class="label">Gold:</span>
+                    <span class="value" id="gold-display">500</span>
+                </div>
+                <div class="stat">
+                    <span class="label">Lives:</span>
+                    <span class="value" id="lives-display">20</span>
+                </div>
+                <div class="stat">
+                    <span class="label">Wave:</span>
+                    <span class="value" id="wave-display">1</span>
+                </div>
+            </div>
+        </div>
+        <canvas id="gameCanvas" width="1200" height="600"></canvas>
+        <div class="ui-bottom">
+            <div class="tower-selector" id="tower-selector">
+                <button class="tower-btn" data-tower="gun" title="Gun Tower - 100g">Gun</button>
+                <button class="tower-btn" data-tower="freeze" title="Freeze Tower - 150g">Freeze</button>
+                <button class="tower-btn" data-tower="laser" title="Laser Tower - 200g">Laser</button>
+            </div>
+            <button class="wave-btn" id="wave-btn">Start Wave</button>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
